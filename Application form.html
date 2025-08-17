@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <center>
+  <h1>TELANGANA STATE ROAD TRANSPORT CORPORATION</h1>
+  <h2>GENERAL BUS PASS APPLICATION</h2>
+  `<form action="./submit.html"method="get" enctype="text/plain">
+    <fieldset style="Width:600px;">
+      <legend><b>Application Details</b></legend>
+     <label for="name">Name:<span style="color:red">*</span></label>
+    <input type="text" name="firstName" id="name">
+    
+    <label for="Father's/Guardian's Name">Father's/Guardian's Name:<span style="color:red">*</span></label>
+    <input type="text" name="Name" id="Father's/Guardian's Name">
+    <br>
+    <label for="date">Date of birth:<span style="color:red">*</span></label>
+    <input type="date" name="date" id="date">
+    <label for="gender">Gender:<span style="color:red">*</span></label>
+    <label for="female">Female:</label>
+    <input type="radio"id="female" name="Gender" value="female">
+    <label for="male">male:</label>
+    <input type="radio" id="male" name="Gender" value="male">
+    <br>
+    <label for="age">Age As On:<span style="color:red">*</span></label>
+        <input type="checkbox" id="year" name="AgeAsOn" value="Year(s)">
+    <label for="Year">Year(s):</label>
+
+    <input type="checkbox" id="Month" name="AgeAsOn" value="Month(s)">
+    <label for="Month">Month(s):</label>
+     <input type="checkbox" id="Day" name="AgeAsOn" value="Day(s)">
+    <label for="Day">Day(s):</label>
+    <label for="adhaar">Aadhaar No:<span style="color:red">*</span></label>
+    <input type="text" id="adhaar"name="adhaar" maxlength="12 requried">
+   
+   <br>
+  <label for="whatsapp">WhatsApp No:<span style="color:red">*</span></label>
+    <input type="te1" id="whatsapp"name="whatsapp" maxlength="10 requried"> 
+     <label for="email">E-mail Id:<span style="color:red">*</span></label>
+    <input type="email" id="email"name="email">  <br>
+     <label for="">Photo:<span style="color:red">*</span></label>
+    <input type="file" id="Photo"name="Photo requried"> >
+    </fieldset>
+      <br>
+      
+  <fieldset style="Width:600px;">
+    <legend><b>Residential Address Details</b></legend>
+
+    <!-- Applicant's Address -->
+    <label for="address">Applicant's Address <span style="color:red">*</span></label><br>
+    <textarea id="address" name="address" rows="4" cols="40" placeholder="Enter your full address" required></textarea>
+  
+
+    <!-- District -->
+    <label for="district">District <span style="color:red">*</span></label>
+    <select id="district" name="district" required>
+      <option value="">--Select District--</option>
+      <option value="Hyderabad">HYDERABAD</option>
+      <option value="RangaReddy">RANGA REDDY</option>
+      <option value="Medchal">MEDCHAL</option>
+    </select>
+    <br>
+
+    <!-- Mandal -->
+    <label for="mandal">Mandal <span style="color:red">*</span></label>
+    <input type="text" id="mandal" name="mandal" placeholder="Enter Mandal" required>
+    
+
+    <!-- Village -->
+    <label for="village">Village<span style="color:red">*</span></label>
+    <select id="village" name="village" required>
+      <option value="">--Select Village--</option>
+      <option value="Hyderabad">HYDERABAD</option>
+      <option value="Secunderabad">SECUNDERABAD</option>
+    </select>
+    <br>
+
+    <!-- Pincode -->
+    <label for="pincode">Pincode<span style="color:red">*</span></label>
+    <input type="number" id="pincode" name="pincode" placeholder="Enter Pincode">
+    <br>
+    </fieldset>
+    
+      <fieldset style="Width:600px;">
+  <legend><b>Pass Type Details</b></legend>
+
+  <!-- City -->
+  <label for="city">City <span style="color:red">*</span></label>
+  <input type="text" id="city" name="city" value="Hyderabad" readonly>
+  <br><br>
+
+  <!-- Pass Type -->
+ <label for="passType"> Pass Type <span style="color:red">*</span></label>
+  <select id="passType" name="passType" required>
+    <option value="">-----Select-----</option>
+    <option value="monthly">Monthly Pass</option>
+    <option value="quarterly">Quarterly Pass</option>
+    <option value="halfyearly">Half-Yearly Pass</option>
+    <option value="yearly">Yearly Pass</option>
+    <option value="student">Student Pass</option>
+    <option value="employee">Employee Pass</option>
+  </select>
+  <br><br>
+
+</fieldset>
+
+  </fieldset>
+</form>
+  
+    <title>Mode of Payment & Pass Collection</title>
+</head>
+<body>
+    <form>
+        <fieldset style="width: 600px;">
+            <legend><b>Mode of Payment & Pass Collection</b></legend>
+
+            <!-- Payment Mode -->
+            <label for="paymentMode">Payment Mode <span style="color:red">*</span></label><br>
+            <select id="paymentMode" name="paymentMode" required>
+                <option value="">-- Select Payment Mode --</option>
+                <option value="online">Online Payment</option>
+                <option value="card">Debit/Credit Card</option>
+                <option value="upi">UPI</option>
+                <option value="netbanking">Net Banking</option>
+                <option value="cash">Cash at Counter</option>
+            </select>
+            <br>
+
+            <!-- Pass Delivery Mode -->
+            <label for="deliveryMode">Pass Delivery Mode <span style="color:red">*</span></label><br>
+            <select id="deliveryMode" name="deliveryMode" required>
+                <option value="">-- Select Pass Delivery Mode --</option>
+                <option value="counter">Payment at Counter</option>
+                <option value="email">Email Delivery</option>
+                <option value="post">Home Delivery by Post</option>
+            </select>
+            <br>
+
+            <!-- Collection Center -->
+            <label for="collectionCenter">Center at which you want to Collect Pass <span style="color:red">*</span></label><br>
+            <select id="collectionCenter" name="collectionCenter" required>
+                <option value="">-- Select --</option>
+                <option value="hyd1">Hyderabad - Center 1</option>
+                <option value="hyd2">Hyderabad - Center 2</option>
+                <option value="hyd3">Hyderabad - Center 3</option>
+            </select>
+            <br>
+        </fieldset>
+    </form>
+     
+</center>
+  
+</body>
+</html>
